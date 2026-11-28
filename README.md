@@ -78,13 +78,13 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 | [Battery percentage](https://creatorad.itch.io/gd-get-battery-percentage)  | Get current battery percentage.                  | [Creator AD](https://creatorad.itch.io/)                       |
 | [Pixel House Time Pass](https://markusschuetz.itch.io/pixel-house-time-pass) | Create persistent real-world time periods measured in whole calendar months. | [Pixel House Apps](https://markusschuetz.itch.io/) |
 | [Signals](https://github.com/charuse/Signals) | Allows calling and receiving signals for re-using the same actions in the Action Sheet. | [charuse](https://github.com/charuse) |
-| [Input Manager](https://fuzzystudios.itch.io/input-manager-for-gdevelop) |An input manager for gdevelop. Has variants for gamepads, multitouch joystick and buttons, and keyboard.| [Fuzzy](https://fuzzystudios.itch.io/) |
 
 ## Input
 
 | Name                                                                       | Short Description                               | Author                              |
 | -------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------- |
 | [InputCJK Extension](https://github.com/PANDAKO-GitHub/InputCJK_Extension) | An extension for entering multibyte characters. | [PANDAKO](https://pandako.itch.io/) |
+| [Input Manager](https://fuzzystudios.itch.io/input-manager-for-gdevelop) |An input manager for gdevelop. Has variants for gamepads, multitouch joystick and buttons, and keyboard.| [Fuzzy](https://fuzzystudios.itch.io/) |
 
 ## Movement
 
