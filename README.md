@@ -84,6 +84,7 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 | Name                                                                       | Short Description                               | Author                              |
 | -------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------- |
 | [InputCJK Extension](https://github.com/PANDAKO-GitHub/InputCJK_Extension) | An extension for entering multibyte characters. | [PANDAKO](https://pandako.itch.io/) |
+| [Input Manager](https://fuzzystudios.itch.io/input-manager-for-gdevelop) |An input manager for gdevelop. Has variants for gamepads, multitouch joystick and buttons, and keyboard.| [Fuzzy](https://fuzzystudios.itch.io/) |
 
 ## Movement
 
