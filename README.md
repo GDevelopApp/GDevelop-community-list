@@ -115,6 +115,7 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 | [Supabase Save State](https://codeberg.org/romw314/supabase-save-gdevelop#readme) | Allows to save the game state to supabase.                                                                       | [romw314](https://romw314.itch.io)                                   |
 | [OneSignal](https://gist.github.com/TheGemDev)                                    | OneSignal is the fastest and most reliable service to send push notifications, in-app messages, SMS, and emails. | [Gem Dev](https://gist.github.com/TheGemDev)                         |
 | [Weather](https://github.com/jasonheller/GDev-WeatherExtension)                   | Get the weather data from an API Key of openweathermap.                                                          | [Jason Heller](https://github.com/jasonheller/GDev-WeatherExtension) |
+| [Paymos Checkout](https://github.com/Paymos-labs/gdevelop-paymos)                 | Open Paymos Hosted Checkout links, render pure-JS payment QR codes, and run unsigned server-time checks in GDevelop 5 games with zero browser secrets. | [Paymos Labs](https://paymos.io/)                                    |
 
 ## User interface
 
