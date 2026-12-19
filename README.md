@@ -9,7 +9,9 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 
 ## Ads
 
-> Be the first to suggest an extension here!
+| Name | Short Description | Author |
+| --- | --- | --- |
+| [Ezoic Game SDK](https://github.com/ezoic/ezoic-gdevelop-sdk) | Rewarded and commercial ad breaks, banners, explicit test mode, and game pause/audio restoration through the shared Ezoic Game SDK. | [Ezoic](https://github.com/ezoic) |
 
 ## Advanced
 
