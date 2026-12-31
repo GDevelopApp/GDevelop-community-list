@@ -33,6 +33,7 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 | [AudioCore](https://khantlol.itch.io/audiocore-extension)    | Sync to tempo/beat, play with dynamic music layers.          | [KhAnTlol](https://khantlol.itch.io/)            |
 | [Audio from URL](https://github.com/zotusx/AudioFromURL)     | Play music and sounds directly from the internet via a link. | [zotusx](https://github.com/zotusx/AudioFromURL) |
 | [Proximity voice](https://avram.itch.io/proximity-voice-gdevelop-extension) | Add proximity-based voice chat to your multiplayer games. | [Avram](https://avram.itch.io/)      |
+| [Kanti Tiny](https://github.com/kantiai/kanti-sdk/tree/main/games/gdevelop) | Give characters a spoken English voice that works offline (text to speech, 254 KB). A scene variable follows the loudness, so mouths can move. | [Kanti AI](https://github.com/kantiai) |
 
 ## Camera
 
