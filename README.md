@@ -136,6 +136,7 @@ This is a list of extensions made by members of the [GDevelop](https://gdevelop.
 | [HeartPieClones](https://github.com/ZeroAlvein/Gdevelop-Extensions/tree/main/HeartPieClones) | Display sprite frames of animation based on some number at any position in various ways, for example hearts based on your health. | [ZeroX4](https://github.com/ZeroAlvein) |
 | [Formatter](https://github.com/ZeroAlvein/Gdevelop-Extensions/tree/main/Formatter) | Formats large numbers like 1000 to 1.0000 or 1K, pick random word from string of words, format in game or device time in various ways. | [ZeroX4](https://github.com/ZeroAlvein) |
 | [Iframe sprites](https://fuzzystudios.itch.io/iframe-sprites-for-gdevelop) | Creates and attaches iframes to sprites. Useful for anything that would require embedding either media or webpages | [fuzzy](https://github.com/fuzzystudios) |
+| [Sharp Text](https://featured508.itch.io/sharp-text-extension) | Makes blurry text much sharper and easier to read. | [featured508](https://github.com/featured508) |
 
 ## Visual effect
 
